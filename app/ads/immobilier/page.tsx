@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     question: "Qui répond à ma demande et sous quel délai ?",
-    answer: "Votre message ou appel est traité directement par le cabinet de Maître Abderrazak Errouissi, du lundi au samedi entre 09h00 et 19h30. Une réponse vous est apportée rapidement (généralement en moins de deux heures ouvrées) pour orienter utilement votre situation.",
+    answer: "Votre message ou appel est traité directement par le cabinet de Maître Abderrazak Errouissi, du lundi au samedi entre 08h45 et 19h30. Une réponse vous est apportée rapidement (généralement en moins de deux heures ouvrées) pour orienter utilement votre situation.",
   },
 ];
 
@@ -65,7 +65,7 @@ export default function FrenchPropertyCampaignPage() {
     "@type": "LegalService",
     "@id": `${siteUrl}/#cabinet`,
     name: "Cabinet de Maître Abderrazak Errouissi",
-    url: siteUrl,
+    url: `${siteUrl}/fr`,
     telephone: firm.telephone,
     foundingDate: firm.founded,
     address: {
@@ -78,7 +78,7 @@ export default function FrenchPropertyCampaignPage() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5.0",
-      reviewCount: "24",
+      reviewCount: "39",
       bestRating: "5",
       worstRating: "1",
     },
@@ -115,13 +115,13 @@ export default function FrenchPropertyCampaignPage() {
               <div className={styles.heroPractical}>
                 <span>📍 Cabinet à Mohammedia · Dossiers partout au Maroc</span>
                 <span className={styles.heroPracticalDivider}>·</span>
-                <span>🕒 Lun–Sam : 09h00–19h30</span>
+                <span>🕒 Lun–Sam : 08h45–19h30</span>
               </div>
               <ContactButtons position="hero" />
               <p className={styles.directNumber}>Appel direct : <a href={`tel:${firm.telephone}`} data-contact-position="hero_number" dir="ltr">{firm.displayTelephone}</a></p>
               <div className={styles.heroEvidence}>
                 <p>Maître Abderrazak Errouissi · Avocat depuis <bdi>1992</bdi> (<bdi>+34</bdi> ans)</p>
-                <p>Note <bdi>5,0/5</bdi> sur Google Maps · <bdi>24</bdi> avis clients vérifiés · Barreau de Casablanca</p>
+                <p>Note <bdi>5,0/5</bdi> sur Google Maps · <bdi>39</bdi> avis clients vérifiés · Barreau de Casablanca</p>
               </div>
             </div>
             <div id="consultation" className={styles.consultation}>

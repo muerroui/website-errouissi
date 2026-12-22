@@ -4,11 +4,13 @@ import { guides } from "@/lib/guides";
 import { getGuidePath } from "@/lib/guide-slugs";
 import type { GuideKey } from "@/lib/guide-slugs";
 
+const LAST_MODIFIED = "2026-12-02T00:00:00.000Z";
+
 function entry(path: string, frPath: string, arPath: string, priority: string, changefreq: string) {
   return `
   <url>
     <loc>${siteUrl}${path}</loc>
-    <lastmod>${new Date().toISOString()}</lastmod>
+    <lastmod>${LAST_MODIFIED}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
     <xhtml:link rel="alternate" hreflang="fr-MA" href="${siteUrl}${frPath}" />

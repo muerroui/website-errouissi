@@ -9,8 +9,20 @@ import { propertyCertificateGuide, conservatorySeizureGuide } from "@/lib/guides
 import { soulaliyateGuide } from "@/lib/guides/soulaliyate";
 import { preliminarySaleGuide, judicialAuctionGuide } from "@/lib/guides/real-estate-contracts";
 import { realEstateTaxGuide } from "@/lib/guides/real-estate-tax";
+import { leaseTerminationGuide, mandatoryBequestGuide, hiddenDefectsGuide, condominiumGuide } from "@/lib/guides/new-opportunities";
+import { donationGuide } from "@/lib/guides/donation";
+import { improveGuides } from "@/lib/guides/improvements";
+import { correctLegalGuides } from "@/lib/guides/legal-corrections";
+import { additionalDisputeGuides } from "@/lib/guides/additional-disputes";
+import { enrichDisputes } from "@/lib/guides/dispute-enrichments";
 
-export const guides: Record<GuideKey, GuideDefinition> = {
+const baseGuides: Record<GuideKey, GuideDefinition> = {
+  ...additionalDisputeGuides,
+  donation: donationGuide,
+  leaseTermination: leaseTerminationGuide,
+  mandatoryBequest: mandatoryBequestGuide,
+  hiddenDefects: hiddenDefectsGuide,
+  condominium: condominiumGuide,
   immatriculation: immatriculationGuide,
   expropriation: expropriationGuide,
   opposition: oppositionGuide,
@@ -33,6 +45,8 @@ export const guides: Record<GuideKey, GuideDefinition> = {
   realEstateTax: realEstateTaxGuide,
   judicialAuction: judicialAuctionGuide,
 };
+
+export const guides = enrichDisputes(correctLegalGuides(improveGuides(baseGuides)));
 
 export function getGuideBySlug(locale: Locale, slug: string) {
   return Object.values(guides).find((guide) => guide.content[locale].slug === slug);

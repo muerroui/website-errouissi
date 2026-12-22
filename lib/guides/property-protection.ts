@@ -1,7 +1,7 @@
 import type { GuideDefinition } from "@/lib/guide-types";
 
 const landRegistrationLaw = "https://adala.justice.gov.ma/api/uploads/2024/06/25/%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B8%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-1719327275958.pdf";
-const civilProcedureCode = "https://adala.justice.gov.ma/api/uploads/2024/07/04/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D8%B7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-1720092144342.pdf";
+const civilProcedureCode = "https://adala.justice.gov.ma/api/uploads/2026/09/09/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.07%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2058.25%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%B7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-1788960927552.pdf";
 const ancfccPortal = "https://www.ancfcc.gov.ma/";
 
 export const propertyCertificateGuide: GuideDefinition = {
@@ -85,7 +85,7 @@ export const propertyCertificateGuide: GuideDefinition = {
         "Date et heure de délivrance du certificat (exiger un document de moins de 3 mois, et de moins de 48h au compromis).",
         "Vérification de la concordance de l'identité du vendeur avec sa Carte Nationale d'Identité.",
         "Contrôle de l'absence de prénotation judiciaire (art. 85 du dahir du 12 août 1913).",
-        "Contrôle de l'absence de saisie conservatoire (art. 452 du Code de procédure civile) ou de saisie exécution.",
+        "Vérification des saisies ou autres inscriptions mentionnées sur le certificat.",
         "Vérification des hypothèques bancaires et obtention préalable d'un engagement de mainlevée chiffré.",
         "Activation confirmée de l'abonnement au service Muhafadati pour la parcelle concernée.",
       ],
@@ -154,7 +154,7 @@ export const propertyCertificateGuide: GuideDefinition = {
           title: "كيفية قراءة جدول التحملات والقيود والرهون المسجلة",
           paragraphs: [
             "يحتوي القسم الثاني من شهادة الملكية على 'جدول التحملات العقارية'، وهو الجزء الأكثر خطورة وحساسية في المعاملات العقارية. ويُبين هذا الجدول وجود الرهون الرسمية الاتفاقية لفائدة الأبناك، أو الرهون الجبرية لفائدة الخزينة العامة أو الصندوق الوطني للضمان الاجتماعي.",
-            "كما يُسجل بالجدول التقييد الاحتياطي (المنظم بالفصلين 85 و86 من ظهير التحفيظ) الذي يدل على وجود نزاع قضائي معروض على المحكمة بخصوص ملكية العقار أو صحة تفويته، فضلاً عن الحجوزات التحفظية الصادرة عن رؤساء المحاكم (الفصل 452 ق.م.م) وحجوزات التنفيذ، والارتفاقات العقارية، وشرط 'منع التفويت' المقيد لفائدة الدولة أو الجماعات الترابية.",
+            "قد تظهر في الشهادة تقييدات احتياطية أو حجوزات أو ارتفاقات أو قيود أخرى. يجب فحص سند كل تقييد ووضع المسطرة المرتبطة به؛ فالتقييد الاحتياطي لا يعني دائماً وجود دعوى قضائية.",
           ],
           note: "إن إدلاء البائع بشهادة ملكية قديمة يعود تاريخها لأشهر خلت لا يوفر أي أمان تعاقدي؛ فقد يكون العقار قد أُثقل بتقييد احتياطي أو حجز قضائي في اليوم الموالي لاستخراجها.",
         },

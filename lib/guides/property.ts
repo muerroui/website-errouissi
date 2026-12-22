@@ -218,7 +218,7 @@ export const oppositionGuide: GuideDefinition = {
       ctaText: "تواصلوا مع مكتب الأستاذ عبد الرزاق الرويسي بالمحمدية لتدقيق الوثائق والمساطر ونيابة قانونية محكمة أمام المحافظة العقارية وقضاء التحفيظ.",
       serviceLabel: "القانون العقاري وقضاء التحفيظ",
       sourcesLabel: "المصادر الرسمية",
-      sources: [{ label: "الوكالة الوطنية للمحافظة العقارية — المسطرة العادية", url: "https://www.ancfcc.gov.ma/arnos-m%C3%A9tiers/conservation-fonci%C3%A8re-cadastre/procedure-normale/" }, { label: "الوكالة الوطنية للمحافظة العقارية — النصوص القانونية", url: ancfccTexts }],
+      sources: [{ label: "الوكالة الوطنية للمحافظة العقارية — المسطرة العادية", url: "https://www.ancfcc.gov.ma/ProcedureNormaleAr/" }, { label: "الوكالة الوطنية للمحافظة العقارية — النصوص القانونية", url: ancfccTexts }],
     },
   },
 };

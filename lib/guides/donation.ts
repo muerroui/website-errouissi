@@ -1,0 +1,42 @@
+import type { GuideDefinition } from "@/lib/guide-types";
+
+const rightsCode = "https://adala.justice.gov.ma/api/uploads/2026/07/28/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.11.178%20%2039.08%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A%D8%A9-1785250244908.pdf";
+const familyCode = "https://adala.justice.gov.ma/api/uploads/2024/07/22/%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-1721646687560.pdf";
+
+export const donationGuide: GuideDefinition = {
+  key: "donation", serviceKey: "succession", authorVerified: false,
+  publishedAt: "2026-12-21", updatedAt: "2026-12-21", relatedGuides: ["inheritance", "indivision", "property-certificate"],
+  content: {
+    fr: {
+      slug: "donation-immobiliere-maroc-revocation",
+      seo: { title: "Donation immobilière au Maroc : acte et remise en cause", description: "Donation immobilière au Maroc : documents, droits du donataire et questions sur la remise en cause de l'acte." },
+      category: "Donation et patrimoine", h1: "Donation immobilière au Maroc : acte et remise en cause",
+      lead: "Donner un bien immobilier de son vivant soulève des questions sur les droits transmis, la forme de l'acte et les conséquences pour la famille.",
+      intro: ["Le Code des droits réels, loi 39.08, traite notamment de la donation d'un immeuble ou d'un droit réel immobilier. Les règles et les formalités dépendent du bien, de son statut et des parties.", "Ce guide concerne les biens immobiliers. Une donation, un testament et un partage de succession ne sont pas interchangeables ; leur qualification exige l'examen des documents et de la chronologie."],
+      takeaways: ["Identifier précisément le bien, les parties et les droits transmis.", "Vérifier l'acte, les formalités et la situation foncière.", "La remise en cause d'une donation dépend de conditions à étudier au cas par cas."],
+      sections: [
+        { id: "acte", title: "Que vérifier avant une donation immobilière ?", paragraphs: ["Il faut rapprocher l'identité et la capacité des parties, le titre ou les actes de propriété, les charges et l'objet exact de la donation. La présence d'une quote-part indivise appelle une attention particulière.", "La loi prévoit des exigences concernant l'acte et les droits immobiliers. Les formalités applicables dépendent notamment du statut du bien ; elles doivent être vérifiées auprès des professionnels compétents."], bullets: ["Identifier le bien et les droits que détient le donateur.", "Examiner les inscriptions, charges et droits des tiers.", "Conserver l'acte et les justificatifs des formalités accomplies."] },
+        { id: "retour", title: "Peut-on revenir sur une donation ?", paragraphs: ["Le retour sur une donation immobilière n'est pas automatique. Le Code des droits réels encadre notamment l'exercice de l'اعتصار et prévoit des conditions et des obstacles ; la relation entre les parties et les circonstances de l'acte sont déterminantes.", "Une contestation de la validité d'un acte est une question distincte d'un retour sur une donation. Il faut examiner les documents et le fondement invoqué avant d'envisager une démarche."], note: "Il ne faut pas supposer qu'une donation peut être annulée à la seule demande du donateur, ni qu'aucune contestation n'est possible." },
+        { id: "succession", title: "Donation et succession : quelles questions poser ?", paragraphs: ["Lors d'une succession, les héritiers peuvent avoir besoin d'identifier une donation antérieure et ses effets sur les biens en discussion. La date de l'acte, les personnes concernées et les documents fonciers permettent de situer la question.", "Les situations impliquant la maladie du donateur, des héritiers ou un acte contesté exigent une analyse particulière ; aucune conséquence ne peut être déduite du seul lien familial."] },
+      ],
+      checklistTitle: "Documents utiles", checklistIntro: "Les pièces nécessaires varient selon le bien et la question posée.", checklist: ["Acte de donation et pièces d'identité disponibles.", "Titre foncier ou actes de propriété, inscriptions et plans.", "Correspondances et, s'il y a lieu, actes de succession ou décisions."],
+      faqTitle: "Questions sur la donation immobilière", faqs: [{ question: "Peut-on revenir librement sur une donation immobilière ?", answer: "Non, la remise en cause dépend du fondement invoqué et des conditions applicables ; il faut examiner l'acte et la situation des parties." }, { question: "Une donation est-elle identique à un testament ?", answer: "Non. Leur objet et leur moment d'effet diffèrent ; les documents et la situation doivent être examinés pour qualifier l'acte." }],
+      ctaTitle: "Une question sur une donation immobilière ?", ctaText: "Présentez l'acte et les documents fonciers disponibles pour examiner votre situation.", serviceLabel: "Successions et héritage", sourcesLabel: "Sources officielles consultées le 21 décembre 2026", sources: [{ label: "Ministère de la Justice — Code des droits réels, loi 39.08, version consolidée au 16 juillet 2026", url: rightsCode }, { label: "Ministère de la Justice — Code de la famille, version consolidée au 29 juillet 2021", url: familyCode }],
+    },
+    ar: {
+      slug: "الهبة-العقارية-والرجوع-فيها-بالمغرب",
+      seo: { title: "الهبة العقارية بالمغرب: العقد والرجوع فيها", description: "الهبة العقارية بالمغرب: الوثائق والحقوق والأسئلة المتعلقة بالرجوع في الهبة والطعن في العقد." },
+      category: "الهبة والذمة المالية", h1: "الهبة العقارية في المغرب: العقد والرجوع فيها", lead: "تثير هبة عقار أثناء حياة الواهب أسئلة حول الحق المنقول وشكل العقد وآثاره على الأسرة.",
+      intro: ["تنظم مدونة الحقوق العينية، القانون 39.08، خصوصاً هبة العقار أو الحق العيني العقاري. وتختلف الوثائق والإجراءات بحسب وضع العقار والأطراف.", "يقتصر هذا الدليل على العقارات. وتختلف الهبة عن الوصية وعن قسمة التركة، ويقتضي تكييف التصرف فحص الوثائق وتسلسل الوقائع."],
+      takeaways: ["تحديد العقار والأطراف والحقوق موضوع الهبة بدقة.", "فحص العقد والإجراءات والوضعية العقارية.", "يخضع الرجوع في الهبة لشروط تدرس بحسب كل حالة."],
+      sections: [
+        { id: "acte", title: "ما الذي يفحص قبل الهبة العقارية؟", paragraphs: ["تفحص هوية الأطراف وأهليتهم، والرسم العقاري أو رسوم الملكية، والتحملات والحق المراد هبته. وتستدعي الحصة المشاعة عناية خاصة.", "يحدد القانون متطلبات تتعلق بالعقد والحقوق العقارية. وتدرس الإجراءات المناسبة بحسب وضع العقار، مع الرجوع للمهنيين المختصين."], bullets: ["تحديد العقار والحقوق التي يملكها الواهب.", "فحص التقييدات والتحملات وحقوق الغير.", "الاحتفاظ بالعقد والوثائق التي تثبت الإجراءات المنجزة."] },
+        { id: "retour", title: "هل يجوز الرجوع في الهبة في القانون المغربي؟", paragraphs: ["الرجوع في الهبة العقارية ليس تلقائياً. تنظم مدونة الحقوق العينية خصوصاً الاعتصار وتضع له شروطاً وموانع؛ وتؤثر صلة الأطراف وظروف العقد في الدراسة.", "يختلف الطعن في صحة العقد عن الرجوع في الهبة. لذلك ينبغي فحص الوثائق والأساس المطلوب قبل اختيار أي إجراء."], note: "لا يفترض إمكان إلغاء الهبة بمجرد رغبة الواهب، كما لا يفترض استحالة الطعن في كل حالة." },
+        { id: "succession", title: "الهبة والتركة: ما الأسئلة التي تطرح؟", paragraphs: ["قد يحتاج الورثة إلى تحديد الهبة السابقة وأثرها في الأموال محل النقاش. وتساعد تواريخ العقد وهوية المعنيين والوثائق العقارية على فهم الوضع.", "تستدعي الحالات المتعلقة بمرض الواهب أو الورثة أو صحة العقد دراسة خاصة؛ ولا تستخلص النتيجة من صلة القرابة وحدها."] },
+      ],
+      checklistTitle: "وثائق مفيدة", checklistIntro: "تختلف الوثائق حسب العقار والسؤال المطروح.", checklist: ["عقد الهبة والوثائق الشخصية المتاحة.", "الرسم العقاري أو رسوم الملكية والتقييدات والتصاميم.", "المراسلات، وعند الاقتضاء وثائق التركة أو الأحكام."],
+      faqTitle: "أسئلة حول الهبة العقارية", faqs: [{ question: "هل يمكن الرجوع بحرية في هبة عقارية؟", answer: "لا، تتوقف إمكانية الرجوع أو الطعن على الأساس والشروط المطبقة وفحص العقد ووضع الأطراف." }, { question: "هل الهبة هي الوصية؟", answer: "لا، يختلف موضوع كل تصرف ووقت أثره؛ ويجب فحص الوثائق والظروف لتحديد التكييف." }],
+      ctaTitle: "هل لديكم سؤال حول هبة عقارية؟", ctaText: "اعرضوا العقد والوثائق العقارية المتاحة لدراسة الوضع.", serviceLabel: "الميراث والتركات", sourcesLabel: "المصادر الرسمية، تاريخ الاطلاع 21 دجنبر 2026", sources: [{ label: "وزارة العدل — مدونة الحقوق العينية 39.08، صيغة محينة بتاريخ 16 يوليوز 2026", url: rightsCode }, { label: "وزارة العدل — مدونة الأسرة، صيغة محينة بتاريخ 29 يوليوز 2021", url: familyCode }],
+    },
+  },
+};

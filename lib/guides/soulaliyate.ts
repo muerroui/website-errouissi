@@ -21,12 +21,12 @@ export const soulaliyateGuide: GuideDefinition = {
       h1: "Terres soulaliyates au Maroc : Ayants droit, baux ruraux et contentieux de tutelle (Loi 62.17)",
       lead: "Régies par la loi n° 62.17 abrogeant le dahir de 1919, les terres des communautés soulaliyates constituent un patrimoine foncier collectif majeur au Maroc. L'accès à la qualité d'ayant droit, la location des parcelles et la contestation des décisions des Nouabs obéissent à des règles de droit strictes.",
       intro: [
-        "Le régime foncier des terres collectives au Maroc a connu une refonte législative historique avec la promulgation de la loi n° 62.17 relative à la tutelle administrative sur les communautés soulaliyates et la gestion de leurs biens, complétée par son décret d'application n° 2.19.973. Ce texte modernise la gouvernance collective tout en réaffirmant le principe fondamental selon lequel les terres collectives demeurent inaliénables, insaisissables et imprescriptibles conformément à l'article 15 de la loi.",
+        "La loi n° 62.17 encadre la tutelle administrative sur les collectivités ethniques et la gestion de leurs biens, avec ses textes d'application. Son article 15 encadre les cessions dans les cas et conditions prévus par la loi ; les biens ne peuvent notamment pas être acquis par possession ou prescription ni faire l'objet de saisie.",
         "L'innovation la plus décisive de la loi 62.17 réside dans l'instauration solennelle de l'égalité entre les hommes et les femmes dans la jouissance des droits collectifs et le partage des fruits ou des parcelles de melkisation. Toutefois, la constitution des listes d'ayants droit par les Nouabs (délégués) donne fréquemment lieu à des omissions, des exclusions arbitraires ou des contestations de baux agricoles, nécessitant la mise en œuvre de recours juridiques rigoureux devant les Conseils de tutelle provincial et central, puis devant le Tribunal administratif.",
       ],
       takeaways: [
         "En vertu de l'article 6 de la loi 62.17, la qualité d'ayant droit appartient désormais sans distinction de sexe à tous les membres de la communauté soulaliyate remplissant les conditions fixées par le statut collectif.",
-        "Les terres soulaliyates ne peuvent être ni vendues, ni hypothéquées, ni acquises par prescription acquisitive (houza) ; toute convention sous seing privé prétendant transférer la propriété est nulle d'une nullité absolue.",
+        "Les cessions des biens de la collectivité sont limitées aux cas et conditions prévus par les textes ; la nature du droit invoqué et le statut de la parcelle doivent être vérifiés avant tout acte.",
         "L'exclusion d'une liste d'ayants droit doit faire l'objet d'une réclamation formelle devant les Nouabs, suivie d'un recours devant le Conseil de tutelle provincial présidé par le Gouverneur, puis d'un pourvoi pour excès de pouvoir devant la justice administrative.",
       ],
       sections: [
@@ -34,11 +34,11 @@ export const soulaliyateGuide: GuideDefinition = {
           id: "statut-inalienabilite",
           title: "Nature juridique et principe d'inaliénabilité des terres collectives",
           paragraphs: [
-            "L'article 15 de la loi n° 62.17 pose un principe d'ordre public intangible : la propriété des biens appartenant aux communautés soulaliyates est collective, inaliénable, insaisissable et imprescriptible. Aucune possession continue, même séculaire, ne peut conférer la propriété privée d'un terrain collectif par la voie de la prescription (التقادم المكسب).",
+            "L'article 15 de la loi n° 62.17 prévoit que les biens des collectivités ethniques ne peuvent être acquis par possession ou prescription ni faire l'objet de saisie. Les cessions sont soumises aux cas et conditions prévus par la loi et ses textes d'application.",
             "Les seules dérogations légales à ce principe concernent : la cession à l'État, aux collectivités territoriales, aux établissements publics ou pour des projets d'investissement d'utilité publique dûment autorisés ; l'expropriation pour cause d'utilité publique selon la loi 7-81 ; et l'opération de melkisation (تمليك) à titre individuel ou collectif au profit exclusif des ayants droit agricoles telle qu'organisée par les lois 62.17 et 64.17.",
           ],
           bullets: [
-            "Nullité d'ordre public de tout acte de cession ou de compromis de vente conclu par un ayant droit isolé.",
+            "Vérifier la nature des droits invoqués et les autorisations requises avant toute opération.",
             "Impossibilité de consentir une hypothèque bancaire sur le sol soulaliyate.",
             "Obligation d'homologation préalable de l'autorité de tutelle (Ministère de l'Intérieur) pour toute transaction dérogatoire.",
           ],
@@ -57,7 +57,7 @@ export const soulaliyateGuide: GuideDefinition = {
           title: "Régime des baux, de la location et de l'investissement agricole",
           paragraphs: [
             "Conformément aux articles 19 à 24 de la loi 62.17, la mise en valeur des terres collectives peut s'effectuer par voie de location (كراء الأراضي السلالية). Les baux doivent impérativement être constatés par écrit et conclus par voie de mise en concurrence (appels d'offres ou enchères publiques sous la supervision de l'autorité de tutelle).",
-            "Le recours au gré à gré n'est admis qu'à titre exceptionnel pour des projets d'investissement agréés générateurs d'emplois durables ou dans le cadre du partenariat agricole avec l'État. Toute sous-location non autorisée ou cession de droit au bail est strictement interdite et entraîne la résiliation immédiate du contrat sans indemnité.",
+            "La loi prévoit la mise en concurrence et, le cas échéant, le gré à gré. Les conditions d'une sous-location ou d'une cession ainsi que leurs conséquences doivent être examinées au regard du contrat et des textes applicables.",
           ],
           bullets: [
             "Contrat de bail type approuvé par la Direction des Affaires Rurales du Ministère de l'Intérieur.",
@@ -97,7 +97,7 @@ export const soulaliyateGuide: GuideDefinition = {
         },
         {
           question: "Peut-on acheter un terrain soulaliyate par acte notarié ou sous seing privé ?",
-          answer: "Non. L'article 15 de la loi 62.17 interdit formellement la vente des terres collectives. Tout prétendu achat d'une terre soulaliyate conclu sous seing privé ou devant témoin est nul d'une nullité absolue et expose l'acheteur à l'expulsion sans indemnité pour occupation sans titre.",
+          answer: "Les cessions de biens collectifs ne sont possibles que dans les cas et conditions prévus par la loi et ses textes d'application. Il faut vérifier le statut de la parcelle, les droits de la personne et les autorisations requises avant d'apprécier un acte.",
         },
         {
           question: "Qu'est-ce que la procédure de melkisation (تمليك الأراضي السلالية) ?",
@@ -128,12 +128,12 @@ export const soulaliyateGuide: GuideDefinition = {
       h1: "الأراضي السلالية بالمغرب: لوائح ذوي الحقوق، كراء أراضي الجموع والطعن أمام مجلس الوصاية (القانون 62.17)",
       lead: "تعتبر أراضي الجماعات السلالية رصيداً عقارياً جماعياً خاضعاً لقواعد خاصة بموجب القانون رقم 62.17 الذي نسخ ظهير 1919. ويتطلب إثبات صفة ذوي الحقوق، كراء الأراضي الفلاحية، أو المنازعة في قرارات النواب سلوك مساطر إدارية وقضائية دقيقة.",
       intro: [
-        "عرف النظام العقاري الجماعي بالمغرب تحولاً تشريعياً جوهرياً بصدور القانون رقم 62.17 بشأن الوصاية الإدارية على الجماعات السلالية وتدبير أملاكها، المصادق عليه بمقتضى الظهير الشريف رقم 1.19.115، ومرسومه التطبيقي رقم 2.19.973. وكرس هذا القانون الطبيعة الحمائية لأراضي الجموع، مؤكداً في مادته 15 أنها أملاك غير قابلة للتفويت، وغير قابلة للحجز، ولا تسقط بالتقادم ولا تكتسب بالحيازة مهما طالت مدتها.",
+        "ينظم القانون رقم 62.17 الوصاية الإدارية على الجماعات السلالية وتدبير أملاكها مع نصوصه التطبيقية. وتنص المادة 15 على عدم اكتساب هذه الأملاك بالحيازة أو التقادم وعدم قابليتها للحجز، وتحدد إطار التفويت في الحالات ووفق الشروط المقررة قانوناً.",
         "ومن أبرز مستجدات القانون 62.17 تكريس المساواة التامة بين النساء والرجال من أعضاء الجماعة السلالية في الانتفاع والتعويضات والتمليك، قاطعاً مع الأعراف السابقة التي أقصت المرأة السلالية. ومع ذلك، تفرز عملية إعداد لوائح ذوي الحقوق من قبل النواب منازعات متكررة تتعلق بالإقصاء أو الحرمان غير المبرر، ما يقتضي تفعيل آليات التظلم أمام مجالس الوصاية الإقليمية والمركزية والطعن أمام المحاكم الإدارية المختصة.",
       ],
       takeaways: [
         "بمقتضى المادة 6 من القانون 62.17، تثبت صفة ذوي الحقوق لأعضاء الجماعة السلالية ذكوراً وإناثاً على قدم المساواة، شريطة استيفاء المعايير القانونية المعتمدة.",
-        "أملاك الجماعات السلالية غير قابلة للتفويت ولا للحجز ولا للتقادم؛ وكل تصرف عرفي يدعي تفويت رقبة الأرض يعد باطلاً بطلاناً مطلقاً بقوة القانون.",
+        "تخضع تفويتات أملاك الجماعات السلالية للحالات والشروط القانونية؛ ويجب التمييز بين ملك الجماعة وحقوق الانتفاع والقطع التي قد يتم تمليكها وفق القانون.",
         "يتم الطعن في الإقصاء من لائحة ذوي الحقوق عبر التظلم أمام النواب، ثم استئناف النزاع أمام مجلس الوصاية الإقليمي ومجلس الوصاية المركزي، مع إمكانية ممارسة دعوى الإلغاء أمام المحكمة الإدارية.",
       ],
       sections: [
@@ -141,11 +141,11 @@ export const soulaliyateGuide: GuideDefinition = {
           id: "statut-inalienabilite",
           title: "الطبيعة القانونية لأملاك الجماعات السلالية ومبدأ عدم القابلية للتفويت",
           paragraphs: [
-            "تنص المادة 15 من القانون رقم 62.17 على مبدأ آمر يتمثل في أن أملاك الجماعات السلالية غير قابلة للتفويت، ولا للحجز، ولا تكتسب بالتقادم المكسب (الحيازة). وبالتالي، فإن أي ادعاء بتملك عقار سلالي بالاستناد إلى مجرد مرور الزمن أو عقود استمرار عرفية يعد باطلاً ولا ينتج أي أثر ناقل للملكية في مواجهة الجماعة السلالية.",
+            "تنص المادة 15 من القانون رقم 62.17 على عدم اكتساب أملاك الجماعات السلالية بالحيازة أو التقادم وعدم قابليتها للحجز، وعلى أن تفويتها لا يتم إلا في الحالات ووفق الشروط المحددة في القانون ونصوصه التطبيقية.",
             "ولا يمكن خروج العقار السلالي من دائرته الجماعية إلا في الحالات المحددة حصراً بمقتضى القانون، وتتمثل في: الاقتناء من طرف الدولة أو الجماعات الترابية أو المؤسسات العمومية أو لفائدة مشاريع الاستثمار المعتمدة ترخيصاً؛ نزع الملكية للمنفعة العامة وفق القانون 7-81؛ أو مسطرة التمليك الفردي أو الجماعي (الميلكية) المخصصة لذوي الحقوق الفلاحيين بموجب القانونين 62.17 و64.17 في الدوائر السقوية والبورية.",
           ],
           bullets: [
-            "البطلان المطلق لكافة عقود البيع العرفية أو التنازلات الصادرة عن ذوي الحقوق بصفة انفرادية.",
+            "التحقق من طبيعة الحقوق والتراخيص المطلوبة قبل أي تصرف.",
             "استحالة رهن أراضي الجموع لدى المؤسسات البنكية كضمانات عينية للديون.",
             "إلزامية مصادقة سلطة الوصاية (وزارة الداخلية - مديرية الشؤون القروية) على أي تصرف استثنائي مأذون به.",
           ],
@@ -164,7 +164,7 @@ export const soulaliyateGuide: GuideDefinition = {
           title: "النظام القانوني لكراء الأراضي السلالية وتثمين الاستثمار",
           paragraphs: [
             "حددت المواد 19 إلى 24 من القانون 62.17 القواعد الصارمة لكراء أملاك الجماعات السلالية. إذ يجب أن يتم الكراء بموجب عقود كتابية مصادق عليها، وعبر آلية المنافسة وطلب العروض أو المزايدة العلنية تحت إشراف لجان إقليمية مختصة، ضماناً للشفافية وتثمين المداخيل لفائدة أعضاء الجماعة.",
-            "ولا يُلجأ إلى المسطرة التفاوضية المباشرة (التراضي) إلا بصفة استثنائية لمشاريع الاستثمار الكبرى المعتمدة أو الشراكات الفلاحية المبرمة في إطار استراتيجيات الدولة التنموية. ويحظر القانون كلياً على المكتري التولية (الكراء من الباطن) أو التنازل عن عقد الكراء للغير تحت طائلة الفسخ الفوري دون تعويض ومصادرة التحسينات.",
+            "ينص القانون على المنافسة وعند الاقتضاء التراضي. وتفحص شروط التولية أو التنازل وآثارهما بحسب العقد والنصوص المطبقة.",
           ],
           bullets: [
             "اعتماد دفتر تحملات نموذجي تحدد فيه التزامات المستثمر ونوعية الاستغلال الفلاحي المسموح به.",
@@ -204,7 +204,7 @@ export const soulaliyateGuide: GuideDefinition = {
         },
         {
           question: "هل يمكن تفويت أو شراء أرض سلالية بعقد عرفي أو توثيقي؟",
-          answer: "كلا، يحظر القانون 62.17 في مادته 15 تفويت الأراضي السلالية للأغيار. وتعد جميع المعاملات العرفية المدعية للبيع باطلة بطلاناً مطلقاً، ولا تمنح للمشتري أي حق عيني، بل تعرضه للمتابعة والإفراغ القضائي لاحتلال ملك جماعي بدون سند.",
+          answer: "لا يتم تفويت أملاك الجماعة إلا في الحالات ووفق الشروط المقررة في القانون ونصوصه التطبيقية. ويجب فحص وضع القطعة وطبيعة الحق والتراخيص اللازمة قبل تقييم العقد.",
         },
         {
           question: "ما هو دور مجلس الوصاية المركزي وما هي اختصاصاته؟",
@@ -216,7 +216,7 @@ export const soulaliyateGuide: GuideDefinition = {
         },
       ],
       ctaTitle: "هل تواجه نزاعاً يتعلق بأرض سلالية أو إقصاء من لائحة ذوي الحقوق؟",
-      ctaText: "يتولى الأستاذ محمد الرويسي تمثيلكم وإعداد مذكرات الطعن أمام مجالس الوصاية الإقليمية والمركزية والمحاكم الإدارية لحماية حقوقكم العقارية.",
+      ctaText: "يمكن عرض القرار والوثائق المتاحة على مكتب الأستاذ عبد الرزاق الرويسي لدراسة الوضع والخيارات المناسبة.",
       serviceLabel: "الاطلاع على خدمات العقار الفلاحي والنزاعات الإدارية",
       sourcesLabel: "المصادر والنصوص القانونية الرسمية",
       sources: [

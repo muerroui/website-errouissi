@@ -21,8 +21,8 @@ export const firm = {
   whatsappUrl: "https://wa.me/212668075213",
   defaultOgImage: "/images/cabinet/avocat-mohammedia-cabinet-errouissi.jpg",
   geo: {
-    latitude: 33.6889696,
-    longitude: -7.3816358,
+    latitude: 33.6889793,
+    longitude: -7.3795646,
   },
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/abderrazak-errouissi-407a53348",
@@ -31,7 +31,7 @@ export const firm = {
   googleReviewsUrl: "https://www.google.com/maps/place/Ma%C3%AEtre+Abderrazak+Errouissi+%E2%80%93+Avocat+Mohammedia/data=!4m2!3m1!1s0x0:0xe5b926ae4d6d05ce?sa=X&ved=1t:2428&ictx=111",
   rating: {
     score: "5,0",
-    reviewCount: 25,
+    reviewCount: 39,
   },
   address: {
     street: "127 Boulevard de Palestine, 1er étage (au-dessus du café Montreal)",

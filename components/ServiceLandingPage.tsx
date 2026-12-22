@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { MessageCircle, Phone } from "lucide-react";
+import { FileText, MessageCircle, Phone } from "lucide-react";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import type { Locale } from "@/lib/i18n";
 import { firm, siteUrl, yearsExperience } from "@/lib/site";
@@ -15,6 +15,7 @@ const ui = {
 export function ServiceLandingPage({ locale, page }: { locale: Locale; page: ServicePageDefinition }) {
   const copy = page.content[locale];
   const labels = ui[locale];
+  const pageUrl = `${siteUrl}${getServicePath(locale, page.key)}`;
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -29,8 +30,28 @@ export function ServiceLandingPage({ locale, page }: { locale: Locale; page: Ser
         "@type": "ListItem",
         position: 2,
         name: copy.h1,
-        item: `${siteUrl}${getServicePath(locale, page.key)}`,
+        item: pageUrl,
       },
+    ],
+  };
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    name: copy.h1,
+    serviceType: copy.seo.title,
+    description: copy.seo.description,
+    url: pageUrl,
+    inLanguage: locale === "ar" ? "ar-MA" : "fr-MA",
+    provider: {
+      "@id": `${siteUrl}/${locale}#cabinet`,
+    },
+    areaServed: [
+      "Mohammédia",
+      "Casablanca",
+      "Benslimane",
+      "Rabat",
+      { "@type": "Country", name: "Maroc" },
     ],
   };
 
@@ -41,6 +62,12 @@ export function ServiceLandingPage({ locale, page }: { locale: Locale; page: Ser
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(serviceJsonLd).replace(/</g, "\\u003c"),
         }}
       />
 
@@ -140,6 +167,7 @@ export function ServiceLandingPage({ locale, page }: { locale: Locale; page: Ser
         </div>
       </section>
 
+      {page.key === "litigesLocatifs" && <section className="border-t border-slate-900/15 px-5 py-10 sm:px-8 lg:px-12"><div className="mx-auto max-w-[86rem] space-y-4"><Link className="block font-semibold underline underline-offset-4" href={locale === "fr" ? "/fr/guides/resiliation-bail-location-maroc" : "/ar/guides/فسخ-عقد-الكراء-بالمغرب"}>{locale === "fr" ? "Lire le guide sur la résiliation du bail" : "قراءة دليل فسخ عقد الكراء"}</Link><p className="text-sm text-slate-600">{locale === "fr" ? "Sources officielles consultées le 21 décembre 2026 : " : "المصادر الرسمية، تاريخ الاطلاع 21 دجنبر 2026: "}<a className="underline" href="https://adala.justice.gov.ma/api/uploads/2024/06/21/%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%20%281%29-1718975154075.pdf">{locale === "fr" ? "loi 67.12" : "القانون 67.12"}</a>{" · "}<a className="underline" href="https://adala.justice.gov.ma/api/uploads/2024/03/05/Baux%20des%20immeubles%20ou%20des%20locaux%20lou%C3%A9s%20%C3%A0%20usage%20commercial-1709645781229.pdf">{locale === "fr" ? "loi 49.16" : "القانون 49.16"}</a></p></div></section>}
       <section className="border-t border-slate-900/15 px-5 py-16 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-[86rem] flex-col gap-7 lg:flex-row lg:items-center lg:justify-between"><h2 className="font-display text-2xl font-semibold">{labels.related}</h2><div className="flex flex-wrap gap-3">{copy.related.map((item) => <Link key={item.key} href={getServicePath(locale, item.key)} className="inline-flex min-h-11 items-center rounded-full border border-slate-900/20 px-5 py-2.5 font-semibold transition-colors hover:border-gold hover:bg-gold/10 motion-reduce:transition-none">{item.label}</Link>)}</div></div>
       </section>
@@ -148,7 +176,7 @@ export function ServiceLandingPage({ locale, page }: { locale: Locale; page: Ser
         <div className="mx-auto grid max-w-[86rem] gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div><h2 className="font-display max-w-[14ch] text-[clamp(2.8rem,5vw,5rem)] font-semibold leading-[1] tracking-[-0.03em] text-balance">{copy.ctaTitle}</h2><p className="mt-6 max-w-[62ch] text-lg leading-8 text-navy/75">{copy.ctaText}</p></div>
           <div className="w-full sm:w-72 lg:w-80 lg:justify-self-end">
-            <Link href={`/${locale}/contact`} className="inline-flex min-h-14 w-full items-center justify-between gap-8 rounded-xl bg-navy px-6 py-4 font-semibold text-white shadow-2xl transition-[transform,background-color] duration-300 hover:-translate-y-0.5 hover:bg-slate-900 motion-reduce:transform-none motion-reduce:transition-none">{labels.call}<Phone aria-hidden="true" size={18} /></Link>
+            <Link href={`/${locale}/contact`} className="inline-flex min-h-14 w-full items-center justify-between gap-8 rounded-xl bg-navy px-6 py-4 font-semibold text-white shadow-2xl transition-[transform,background-color] duration-300 hover:-translate-y-0.5 hover:bg-slate-900 motion-reduce:transform-none motion-reduce:transition-none">{locale === "ar" ? "عرض الملف على المكتب" : "Présenter votre dossier"}<FileText aria-hidden="true" size={18} /></Link>
           </div>
         </div>
       </section>

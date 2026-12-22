@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     question: "من يتولى الرد على تواصلي وما هو الأجل المعتاد؟",
-    answer: "يتولى مكتب الأستاذ عبد الرزاق الرويسي الرد مباشرة على اتصالاتكم ورسائلكم من الاثنين إلى السبت بين 09:00 و19:30. ويتم التفاعل مع طلبكم في أقرب الآجال (عادة خلال ساعتين أثناء أوقات العمل) لتوضيح مسار قضيتكم.",
+    answer: "يتولى مكتب الأستاذ عبد الرزاق الرويسي الرد مباشرة على اتصالاتكم ورسائلكم من الاثنين إلى السبت بين 08:45 و19:30. ويتم التفاعل مع طلبكم في أقرب الآجال (عادة خلال ساعتين أثناء أوقات العمل) لتوضيح مسار قضيتكم.",
   },
 ];
 
@@ -78,7 +78,7 @@ export default function PropertyCampaignPage() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5.0",
-      reviewCount: "24",
+      reviewCount: "39",
       bestRating: "5",
       worstRating: "1",
     },
@@ -115,13 +115,13 @@ export default function PropertyCampaignPage() {
               <div className={styles.heroPractical}>
                 <span>📍 المقر بالمحمدية · مباشرة القضايا بمختلف محاكم المغرب</span>
                 <span className={styles.heroPracticalDivider}>·</span>
-                <span>🕒 من الاثنين إلى السبت: 09:00–19:30</span>
+                <span>🕒 من الاثنين إلى السبت: 08:45–19:30</span>
               </div>
               <ContactButtons position="hero" />
               <p className={styles.directNumber}>للاتصال مباشرة: <a href={`tel:${firm.telephone}`} data-contact-position="hero_number" dir="ltr">{firm.displayTelephone}</a></p>
               <div className={styles.heroEvidence}>
                 <p>الأستاذ عبد الرزاق الرويسي · ممارسة مهنية منذ <bdi>1992</bdi> (<bdi>+34</bdi> سنة)</p>
-                <p>تقييم <bdi>5,0/5</bdi> على Google Maps · <bdi>24</bdi> تقييماً موثقاً · هيئة المحامين بالدار البيضاء</p>
+                <p>تقييم <bdi>5,0/5</bdi> على Google Maps · <bdi>39</bdi> تقييماً موثقاً · هيئة المحامين بالدار البيضاء</p>
               </div>
             </div>
             <div id="consultation" className={styles.consultation}>

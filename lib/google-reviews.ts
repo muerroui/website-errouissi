@@ -23,7 +23,7 @@ export const googleReviewsStats = {
   score: "5,0",
   scoreNumeric: 5.0,
   maxScore: 5,
-  reviewCount: 24,
+  reviewCount: 39,
   positivePercentage: "100%",
   googleUrl: firm.googleReviewsUrl,
 } as const;

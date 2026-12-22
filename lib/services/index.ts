@@ -5,6 +5,7 @@ import { successionPage } from "@/lib/services/succession";
 import { foncierRuralPage } from "@/lib/services/foncier-rural";
 import { fiscalPage } from "@/lib/services/fiscal";
 import { administratifPage } from "@/lib/services/administratif";
+import { litigesLocatifsPage } from "@/lib/services/litiges-locatifs";
 
 export const servicePages: Record<ServiceKey, ServicePageDefinition> = {
   immobilier: immobilierPage,
@@ -12,6 +13,7 @@ export const servicePages: Record<ServiceKey, ServicePageDefinition> = {
   foncierRural: foncierRuralPage,
   fiscal: fiscalPage,
   administratif: administratifPage,
+  litigesLocatifs: litigesLocatifsPage,
 };
 
 export function getServicePath(locale: Locale, key: ServiceKey) {

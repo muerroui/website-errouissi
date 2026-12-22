@@ -1,5 +1,6 @@
 import { firm } from "@/lib/site";
 import type { Locale } from "@/lib/i18n";
+import { getServicePath } from "@/lib/services";
 import { Clock3, MapPin, Phone, Scale } from "lucide-react";
 import Link from "next/link";
 
@@ -53,7 +54,14 @@ export function Footer({ locale }: { locale: Locale }) {
             )}
           </Link>
           <a className="flex min-h-11 items-center gap-3 transition-colors hover:text-gold" href={`tel:${firm.telephone}`}><Phone className="shrink-0 text-gold" size={18} /><span dir="ltr" className="whitespace-nowrap tabular-nums">{firm.displayTelephone}</span></a>
-          <p className="flex items-center gap-3"><Clock3 className="shrink-0 text-gold" size={18} />{locale === "ar" ? <span>الاثنين–السبت: <span dir="ltr" className="inline-block whitespace-nowrap tabular-nums">09:00–19:30</span></span> : "Lundi–samedi : 09:00–19:30"}</p>
+          <p className="flex items-center gap-3"><Clock3 className="shrink-0 text-gold" size={18} />{locale === "ar" ? <span>الاثنين–السبت: <span dir="ltr" className="inline-block whitespace-nowrap tabular-nums">08:45–19:30</span></span> : "Lundi–samedi : 08:45–19:30"}</p>
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <Link href={getServicePath(locale, "immobilier")} className="inline-flex items-center rounded-full border border-white/15 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-gold/60 hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "القانون العقاري" : "Avocat immobilier"}</Link>
+            <Link href={getServicePath(locale, "foncierRural")} className="inline-flex items-center rounded-full border border-white/15 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-gold/60 hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "العقار الفلاحي" : "Foncier rural"}</Link>
+            <Link href={getServicePath(locale, "succession")} className="inline-flex items-center rounded-full border border-white/15 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-gold/60 hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "التركات والميراث" : "Successions"}</Link>
+            <Link href={getServicePath(locale, "fiscal")} className="inline-flex items-center rounded-full border border-white/15 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-gold/60 hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "القانون الضريبي" : "Droit fiscal"}</Link>
+            <Link href={getServicePath(locale, "administratif")} className="inline-flex items-center rounded-full border border-white/15 px-2.5 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-gold/60 hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "القانون الإداري" : "Droit administratif"}</Link>
+          </div>
           <div className="flex flex-wrap items-center gap-2 pt-1">
             <Link href={`/${locale}/guides`} className="inline-flex items-center rounded-full border border-white/20 px-3 py-1.5 text-xs font-medium text-white transition-colors hover:border-gold hover:text-gold motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "الدليل القانوني" : "Guides juridiques"}</Link>
             <Link href={`/${locale}/contact`} className="inline-flex items-center rounded-full border border-gold/50 px-3 py-1.5 text-xs font-medium text-gold transition-colors hover:bg-gold hover:text-navy motion-reduce:transition-none whitespace-nowrap">{locale === "ar" ? "مقر المكتب والتواصل" : "Adresse et contact"}</Link>

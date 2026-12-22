@@ -7,11 +7,11 @@ export const immobilierPage: ServicePageDefinition = {
     fr: {
       slug: "droit-immobilier",
       seo: {
-        title: "Avocat immobilier à Mohammedia et Casablanca",
-        description: "Avocat immobilier au Maroc : titres fonciers, vente, location et litiges à Mohammedia et Casablanca. Analyse rigoureuse depuis 1992.",
+        title: "Avocat immobilier Maroc · Mohammedia | Maître Errouissi",
+        description: "Avocat en droit immobilier au Maroc (Mohammedia, Casablanca) : titres fonciers, vente, bail, indivision et litiges. Maître Errouissi depuis 1992.",
       },
-      eyebrow: "Droit immobilier · Foncier · Maroc",
-      h1: "Avocat immobilier à Mohammedia et Casablanca",
+      eyebrow: "Avocat droit immobilier · Foncier · Maroc",
+      h1: "Avocat en droit immobilier à Mohammedia et au Maroc",
       lead: "Maître Abderrazak Errouissi conseille et défend particuliers, entreprises et agriculteurs dans leurs opérations immobilières et leurs litiges fonciers au Maroc.",
       summary: [
         "Un dossier immobilier engage souvent un patrimoine important. Avant une acquisition, une vente, une location ou un transfert de propriété, le cabinet examine les actes, le titre foncier, les droits inscrits et les risques de contestation.",
@@ -46,6 +46,7 @@ export const immobilierPage: ServicePageDefinition = {
         { question: "Que faire lors d’un conflit de bornage à Benslimane ou dans la Chaouia ?", answer: "Il faut réunir les actes, plans, repères de terrain, constats et éléments de possession, puis comparer les limites documentaires à l’occupation réelle. Une expertise ou une procédure peut être envisagée selon le statut foncier et la nature de l’empiètement." },
       ],
       related: [
+        { key: "litigesLocatifs", label: "Litiges locatifs" },
         { key: "succession", label: "Successions et héritage" },
         { key: "foncierRural", label: "Foncier rural et agricole" },
       ],
@@ -94,6 +95,7 @@ export const immobilierPage: ServicePageDefinition = {
         { question: "كيف يتم فض نزاعات التحديد وتداخل الحدود في الأراضي القروية؟", answer: "تتم معالجة نزاعات الحدود الفلاحية عبر فحص الرسوم القديمة وحدود الجوار ومعالم الأرض الطبيعية، ومطالبتها بندب خبير مساح طبوغرافي محلف لتطبيق الرسوم على الأرض بدقة وتحديد معالم كل ملك وفقاً للقانون." },
       ],
       related: [
+        { key: "litigesLocatifs", label: "نزاعات الكراء" },
         { key: "succession", label: "الميراث وتصفية التركات" },
         { key: "foncierRural", label: "العقار الفلاحي والقروي" },
       ],

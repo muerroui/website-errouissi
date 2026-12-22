@@ -7,6 +7,7 @@ export type GuideSection = {
   paragraphs: string[];
   bullets?: string[];
   note?: string;
+  table?: { caption: string; headers: string[]; rows: string[][] };
 };
 
 export type GuideLocaleContent = {
@@ -32,6 +33,7 @@ export type GuideLocaleContent = {
 
 export type GuideDefinition = {
   key: string;
+  authorVerified?: boolean;
   publishedAt: string;
   updatedAt: string;
   serviceKey: ServiceKey;

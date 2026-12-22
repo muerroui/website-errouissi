@@ -21,14 +21,14 @@ export function GuideJsonLd({ locale, guide }: { locale: Locale; guide: GuideDef
         datePublished: guide.publishedAt,
         dateModified: guide.updatedAt,
         mainEntityOfPage: url,
-        author: {
+        ...(guide.authorVerified !== false ? { author: {
           "@type": "Person",
           "@id": `${siteUrl}/${locale}#avocat`,
           name: isAr ? "الأستاذ عبد الرزاق الرويسي" : "Maître Abderrazak Errouissi",
           jobTitle: isAr
             ? "محامٍ بهيئة الدار البيضاء مقبول لدى محكمة النقض"
             : "Avocat au Barreau de Casablanca, agréé près la Cour de Cassation",
-        },
+        } } : {}),
         publisher: { "@id": `${siteUrl}/${locale}#cabinet` },
         about: copy.category,
         citation: copy.sources.map((source) => source.url),

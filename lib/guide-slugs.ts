@@ -1,6 +1,20 @@
 import type { Locale } from "@/lib/i18n";
 
 export const guideSlugPairs = [
+  { key: "inheritanceActDispute", fr: "contester-acte-heredite-maroc", ar: "الطعن-في-شهادة-الإراثة-بالمغرب" },
+  { key: "mortgageRelease", fr: "mainlevee-hypotheque-logement-economique-maroc", ar: "مشاكل-رفع-الرهن-عن-السكن-الاقتصادي" },
+  { key: "demolitionDecision", fr: "decision-demolition-construction-maroc", ar: "قرار-هدم-البناء-بالمغرب" },
+  { key: "easement", fr: "servitude-droit-passage-maroc", ar: "حق-الارتفاق-وحق-المرور-بالمغرب" },
+  { key: "agriculturalLease", fr: "bail-terre-agricole-maroc", ar: "كراء-الأراضي-الفلاحية-بالمغرب" },
+  { key: "taxPrescription", fr: "prescription-fiscale-maroc", ar: "التقادم-الضريبي-بالمغرب" },
+  { key: "commercialEviction", fr: "eviction-bail-commercial-besoin-maroc", ar: "الإفراغ-للاحتياج-في-الكراء-التجاري" },
+  { key: "offPlanSale", fr: "vente-immobilier-en-cours-construction-maroc", ar: "بيع-العقار-في-طور-الإنجاز-بالمغرب" },
+  { key: "neighbourDamage", fr: "trouble-voisinage-dommages-maroc", ar: "الضرر-من-الجار-بالمغرب" },
+  { key: "donation", fr: "donation-immobiliere-maroc-revocation", ar: "الهبة-العقارية-والرجوع-فيها-بالمغرب" },
+  { key: "leaseTermination", fr: "resiliation-bail-location-maroc", ar: "فسخ-عقد-الكراء-بالمغرب" },
+  { key: "mandatoryBequest", fr: "legs-obligatoire-wassiya-wajiba-maroc", ar: "الوصية-الواجبة-في-المغرب" },
+  { key: "hiddenDefects", fr: "vice-cache-achat-immobilier-maroc", ar: "العيوب-الخفية-في-بيع-العقار-بالمغرب" },
+  { key: "condominium", fr: "litiges-copropriete-syndic-maroc", ar: "نزاعات-الملكية-المشتركة-بالمغرب" },
   { key: "immatriculation", fr: "titre-foncier-conservation-fonciere-maroc", ar: "التحفيظ-العقاري-في-المغرب" },
   { key: "expropriation", fr: "expropriation-indemnisation-maroc", ar: "نزع-الملكية-والتعويض" },
   { key: "opposition", fr: "opposition-immatriculation-fonciere-maroc", ar: "التعرض-على-مطلب-التحفيظ" },

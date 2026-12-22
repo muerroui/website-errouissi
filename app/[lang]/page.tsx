@@ -24,7 +24,7 @@ const featuredGuideKeys: readonly GuideKey[] = [
 const seoCopy: Record<Locale, { title: string; description: string }> = {
   fr: {
     title: "Avocat à Mohammedia depuis 1992 | Maître Errouissi",
-    description: `Maître Abderrazak Errouissi, avocat à Mohammedia depuis 1992 (+${yearsExperience} ans). Foncier rural, terres agricoles, immobilier, successions, MRE et fiscalité au Maroc.`,
+    description: `Maître Abderrazak Errouissi, avocat à Mohammedia depuis 1992 (+${yearsExperience} ans). Droit immobilier, foncier rural, terres agricoles, successions, MRE et fiscalité au Maroc.`,
   },
   ar: {
     title: "محامٍ بالمحمدية منذ 1992 | الأستاذ عبد الرزاق الرويسي",
@@ -69,7 +69,7 @@ const content = {
     faqs: [
       {
         question: "Où se situe le cabinet d’avocat de Maître Abderrazak Errouissi à Mohammedia ?",
-        answer: "Le cabinet est installé au 127 Boulevard de Palestine, 1er étage (au-dessus du café Montreal), 28830 Mohammédia. Il accueille les justiciables du lundi au samedi, de 09h00 à 19h30, avec stationnement sur place et accès adapté aux personnes à mobilité réduite.",
+        answer: "Le cabinet est installé au 127 Boulevard de Palestine, 1er étage (au-dessus du café Montreal), 28830 Mohammédia. Il accueille les justiciables du lundi au samedi, de 08h45 à 19h30, avec stationnement sur place et accès adapté aux personnes à mobilité réduite.",
       },
       {
         question: "Devant quelles juridictions le cabinet intervient-il au Maroc ?",
@@ -123,7 +123,7 @@ const content = {
     faqs: [
       {
         question: "أين يقع مقر مكتب الأستاذ عبد الرزاق الرويسي بالمحمدية؟",
-        answer: "يقع مقر المكتب بـ 127 شارع فلسطين، الطابق الأول (فوق مقهى مونتريال)، المحمدية 28830. يستقبل المكتب المراجعين من الاثنين إلى السبت من الساعة 09:00 إلى 19:30، مع توفر موقف سيارات وولوج ميسر لذوي الحركية المحدودة.",
+        answer: "يقع مقر المكتب بـ 127 شارع فلسطين، الطابق الأول (فوق مقهى مونتريال)، المحمدية 28830. يستقبل المكتب المراجعين من الاثنين إلى السبت من الساعة 08:45 إلى 19:30، مع توفر موقف سيارات وولوج ميسر لذوي الحركية المحدودة.",
       },
       {
         question: "أمام أي المحاكم يترافع المكتب في المغرب؟",

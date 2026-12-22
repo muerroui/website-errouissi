@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 
-export type ServiceKey = "immobilier" | "succession" | "foncierRural" | "fiscal" | "administratif";
+export type ServiceKey = "immobilier" | "succession" | "foncierRural" | "fiscal" | "administratif" | "litigesLocatifs";
 
 export type ServiceLocaleContent = {
   slug: string;

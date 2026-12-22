@@ -21,7 +21,7 @@ const ui = {
     documents: "Préparer votre dossier",
     sources: "Sources institutionnelles",
     legalNote: "Information générale",
-    legalText: "Ce guide présente des repères généraux en droit marocain. Les documents, les délais et la situation du bien doivent être examinés avant de choisir une démarche.",
+    legalText: "Ce guide présente des repères généraux en droit marocain. Les documents, les délais et la situation concernée doivent être examinés avant de choisir une démarche.",
     authorLabel: "Rédigé par",
     authorName: "Maître Abderrazak Errouissi",
     authorRole: "Barreau de Casablanca · Cour de Cassation (depuis 1992)",
@@ -34,8 +34,8 @@ const ui = {
     contact: "Présenter votre dossier",
     related: "Guides à consulter ensuite",
     relatedRead: "Consulter",
-    midCtaTitle: "Dossier urgent ou délai légal en cours ?",
-    midCtaDesc: "Les délais de forclusion ou d'opposition au Maroc sont stricts (souvent 15 à 60 jours). Maître Abderrazak Errouissi analyse vos pièces sous 24h à 48h au cabinet à Mohammedia ou à distance.",
+    midCtaTitle: "Une question sur votre dossier ?",
+    midCtaDesc: "Présentez au cabinet les documents et notifications disponibles pour examiner votre situation et les délais applicables.",
     midCtaCall: "Appeler le cabinet",
     midCtaWhatsapp: "Échange direct sur WhatsApp",
   },
@@ -48,7 +48,7 @@ const ui = {
     documents: "إعداد وثائق الملف",
     sources: "المصادر الرسمية",
     legalNote: "معلومات عامة",
-    legalText: "يقدم هذا الدليل معلومات عامة في إطار القانون المغربي. ويظل فحص الوثائق والآجال والوضعية الخاصة بالعقار ضرورياً قبل اختيار أي إجراء.",
+    legalText: "يقدم هذا الدليل معلومات عامة في إطار القانون المغربي. ويظل فحص الوثائق والآجال وظروف الحالة المعنية ضرورياً قبل اختيار أي إجراء.",
     authorLabel: "إعداد وتحرير",
     authorName: "الأستاذ عبد الرزاق الرويسي",
     authorRole: "هيئة المحامين بالدار البيضاء · محكمة النقض (منذ 1992)",
@@ -61,8 +61,8 @@ const ui = {
     contact: "عرض الملف على المكتب",
     related: "أدلة مرتبطة بالموضوع",
     relatedRead: "قراءة الدليل",
-    midCtaTitle: "ملف مستعجل أو سريان أجل قانوني حاسم؟",
-    midCtaDesc: "آجال التعرض والطعن القضائي بالمغرب قصيرة وحاسمة (غالباً بين 15 و60 يوماً). يتولى الأستاذ عبد الرزاق الرويسي فحص وثائقكم خلال 24 إلى 48 ساعة بالمكتب بالمحمدية أو عن بعد.",
+    midCtaTitle: "هل لديكم سؤال حول ملفكم؟",
+    midCtaDesc: "اعرضوا الوثائق والتبليغات المتاحة على المكتب لدراسة الوضع والآجال المطبقة.",
     midCtaCall: "الاتصال بالمكتب",
     midCtaWhatsapp: "مراسلة فورية عبر واتساب",
   },
@@ -74,7 +74,7 @@ function readingTime(guide: GuideDefinition, locale: Locale) {
     .join(" ")
     .trim()
     .split(/\s+/).length;
-  return Math.max(5, Math.ceil(words / (locale === "ar" ? 170 : 210)));
+  return Math.max(guide.authorVerified === false ? 1 : 5, Math.ceil(words / (locale === "ar" ? 170 : 210)));
 }
 
 export function GuidePage({ locale, guide }: { locale: Locale; guide: GuideDefinition }) {
@@ -113,7 +113,7 @@ export function GuidePage({ locale, guide }: { locale: Locale; guide: GuideDefin
               </div>
 
               <aside className="self-end border-y border-white/10 py-7 text-sm text-slate-300">
-                <div className="border-b border-white/10 pb-5">
+                {guide.authorVerified !== false && <div className="border-b border-white/10 pb-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-300/85">
                     {labels.authorLabel}
                   </p>
@@ -123,7 +123,7 @@ export function GuidePage({ locale, guide }: { locale: Locale; guide: GuideDefin
                   <p className="mt-1 text-xs leading-5 text-slate-400">
                     {labels.authorRole}
                   </p>
-                </div>
+                </div>}
                 <div className="flex items-center justify-between gap-6 border-b border-white/10 py-5">
                   <span>{labels.updated}</span>
                   <time dateTime={guide.updatedAt} className="font-medium text-white">{date}</time>
@@ -164,15 +164,24 @@ export function GuidePage({ locale, guide }: { locale: Locale; guide: GuideDefin
                         {section.bullets.map((item) => <li key={item} className="grid grid-cols-[1.25rem_1fr] gap-4 border-b border-slate-900/15 py-4 leading-7 text-slate-700"><span aria-hidden="true" className="mt-2 h-1.5 w-1.5 rounded-full bg-gold-ink" /><span>{item}</span></li>)}
                       </ul>
                     ) : null}
+                    {section.table ? (
+                      <div className="mt-8 max-w-[72ch] overflow-x-auto">
+                        <table className="w-full min-w-[30rem] border-collapse text-start text-sm leading-6 text-slate-700">
+                          <caption className="mb-3 text-start font-semibold text-slate-900">{section.table.caption}</caption>
+                          <thead><tr>{section.table.headers.map((header) => <th scope="col" key={header} className="border border-slate-300 bg-warm-paper p-3 text-start">{header}</th>)}</tr></thead>
+                          <tbody>{section.table.rows.map((row) => <tr key={row.join("|")}>{row.map((cell, index) => index === 0 ? <th scope="row" key={index} className="border border-slate-300 p-3 text-start font-semibold">{cell}</th> : <td key={index} className="border border-slate-300 p-3 align-top">{cell}</td>)}</tr>)}</tbody>
+                        </table>
+                      </div>
+                    ) : null}
                     {section.note ? <p className="mt-8 max-w-[72ch] bg-warm-paper px-6 py-5 leading-7 text-slate-800">{section.note}</p> : null}
                   </section>
 
-                  {idx === 1 ? (
+                  {idx === 1 && guide.authorVerified !== false ? (
                     <aside className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy via-slate-900 to-navy p-8 text-white shadow-xl ring-1 ring-gold/30 sm:p-10">
                       <div aria-hidden="true" className="absolute -end-10 -top-10 h-40 w-40 rounded-full bg-gold/10 blur-2xl" />
                       <div className="relative">
                         <span className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-amber-300">
-                          {locale === "ar" ? "استشارة قانونية عاجلة" : "Urgence & Délais légaux"}
+                          {locale === "ar" ? "دراسة الملف" : "Étude du dossier"}
                         </span>
                         <h3 className="font-display mt-4 text-2xl font-bold tracking-tight text-white sm:text-3xl">
                           {labels.midCtaTitle}

@@ -131,6 +131,8 @@ export function Header({ locale }: { locale: Locale }) {
     "/fr/mre": "/ar/mre",
     "/ar/mre": "/fr/mre",
     "/fr/services/droit-immobilier": "/ar/services/القانون-العقاري",
+    "/fr/services/avocat-litiges-locatifs-mohammedia": "/ar/services/نزاعات-الكراء",
+    "/ar/services/نزاعات-الكراء": "/fr/services/avocat-litiges-locatifs-mohammedia",
     "/ar/services/القانون-العقاري": "/fr/services/droit-immobilier",
     "/fr/services/succession-heritage": "/ar/services/الميراث-والتركات",
     "/ar/services/الميراث-والتركات": "/fr/services/succession-heritage",

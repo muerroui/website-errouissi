@@ -39,7 +39,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
     openingHoursSpecification: [{
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "09:00",
+      opens: "08:45",
       closes: "19:30",
     }],
     memberOf: [

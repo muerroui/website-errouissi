@@ -732,8 +732,8 @@ export default async function MrePage({ params }: PageProps) {
                     </strong>
                     <span className="text-slate-600 text-sm">
                       {isAr
-                        ? "من الاثنين إلى السبت: 09:00 إلى 19:30"
-                        : "Du lundi au samedi, de 09:00 à 19:30"}
+                        ? "من الاثنين إلى السبت: 08:45 إلى 19:30"
+                        : "Du lundi au samedi, de 08:45 à 19:30"}
                     </span>
                   </div>
                 </div>
